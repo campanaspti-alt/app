@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { Building2, CheckCircle, XCircle, Clock } from "lucide-react";
 import type { ClientList } from "@/types";
-import { COUNTRY_FLAGS, formatDate } from "@/types";
-import { cn } from "@/lib/utils";
+import { COUNTRY_FLAGS } from "@/types";
+import { cn, formatDate } from "@/lib/utils";
 
 interface Props {
   client: ClientList;
